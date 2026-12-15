@@ -1,0 +1,125 @@
+WINTER 2027   /   STONE SPEAKER SERIES
+Siwei Cheng · January 21, 2027
+
+EVENT DETAILS
+
+Who Talks to Whom? Understanding Group Boundaries and Network Hierarchies in Informal Interactions at Academic Conferences Using Thousands of Images
+Siwei Cheng
+Associate Professor of Sociology, Princeton University
+
+Thursday, January 21, 2027 • 10:00–11:30 a.m. ET
+Room 6050, ISR Thompson Building, 426 Thompson St., Ann Arbor
+Free and open to all. Please RSVP at https://myumi.ch/E7A36
+
+
+WEB AND CALENDAR LISTING
+
+Who Talks to Whom? Understanding Group Boundaries and Network Hierarchies in Informal Interactions at Academic Conferences Using Thousands of Images
+
+Siwei Cheng
+Associate Professor of Sociology, Princeton University
+
+Who gets to know whom at an academic conference? Siwei Cheng and her colleagues studied thousands of photographs from 16 conferences. They found that informal conversations were even more segregated by race than the collaborations researchers form when they write papers together.
+
+Thursday, January 21, 2027 • 10:00–11:30 a.m. ET
+Room 6050, ISR Thompson Building, 426 Thompson St., Ann Arbor
+Hosted by the Stone Center for Inequality Dynamics at the University of Michigan.
+Free and open to all. Please RSVP at https://myumi.ch/E7A36
+
+
+NEWSLETTER
+
+January 21  |  Siwei Cheng  |  Who Talks to Whom?
+
+Who talks to whom between conference sessions? Princeton sociologist Siwei Cheng used thousands of photographs to study how race, gender and seniority shape the informal networks that can influence an academic career.
+
+Thursday, January 21, 10–11:30 a.m. ET • Room 6050, ISR Thompson Building
+Free and open to all. Event details and RSVP at https://myumi.ch/E7A36
+
+
+EMAIL SUBJECT
+
+Siwei Cheng on who talks to whom at academic conferences | January 21
+
+EMAIL PREVIEW
+
+Join us for the Stone Speaker Series at 10 a.m. in Room 6050 of the ISR Thompson Building.
+
+EMAIL BODY
+
+Hi everyone,
+
+Who do we meet at academic conferences, and who gets left out of those conversations? Siwei Cheng and her colleagues used thousands of photographs to study how people form groups between sessions.
+
+Please join us on Thursday, January 21, for “Who Talks to Whom? Understanding Group Boundaries and Network Hierarchies in Informal Interactions at Academic Conferences Using Thousands of Images.”
+
+Siwei Cheng
+Associate Professor of Sociology, Princeton University
+10:00–11:30 a.m. ET
+Room 6050, ISR Thompson Building, 426 Thompson St., Ann Arbor
+
+The talk is free and open to all. Please RSVP at https://myumi.ch/E7A36
+
+We hope to see you there!
+
+Stone Center for Inequality Dynamics
+University of Michigan
+
+
+BLUESKY  /  PRE-EVENT
+
+Who talks to whom between conference sessions? Princeton’s Siwei Cheng studied thousands of photos from 16 academic conferences to find out.
+
+January 21 · 10–11:30 a.m. ET
+ISR Thompson Building, Room 6050, Ann Arbor
+Free • RSVP at https://myumi.ch/E7A36
+
+
+LINKEDIN  /  PRE-EVENT
+
+Think about the last conference you attended. Who did you talk to between sessions?
+
+Siwei Cheng and her colleagues studied thousands of photographs from 16 academic conferences. They found that the groups people formed in informal conversations were even more segregated by race than the groups they formed to write papers together.
+
+Join us for the opening talk of the winter Stone Speaker Series, “Who Talks to Whom?” Cheng is an associate professor of sociology at Princeton University.
+
+Thursday, January 21, 2027 • 10–11:30 a.m. ET
+Room 6050, ISR Thompson Building, 426 Thompson St., Ann Arbor
+
+Free and open to all. Please RSVP at https://myumi.ch/E7A36
+
+
+SOCIAL CAPTION
+
+Who talks to whom between conference sessions? Siwei Cheng studied thousands of photos from 16 academic conferences to find out.
+
+Join us for the Stone Speaker Series on Thursday, January 21, 10–11:30 a.m. ET, in Room 6050, ISR Thompson Building, 426 Thompson St., Ann Arbor. Free and open to all.
+
+RSVP at https://myumi.ch/E7A36
+
+
+SHORT POST
+
+Siwei Cheng (Princeton University)
+Who Talks to Whom?
+
+Stone Speaker Series · January 21, 10–11:30 a.m. ET
+ISR Thompson Building, Room 6050 · Free and open to all
+RSVP at https://myumi.ch/E7A36
+
+
+DAY-OF REMINDER
+
+Today at 10 a.m. ET, Siwei Cheng joins us for “Who Talks to Whom?” The talk is free and open to all and runs until 11:30 a.m. in Room 6050, ISR Thompson Building, 426 Thompson St.
+
+Details and RSVP at https://myumi.ch/E7A36
+
+
+SHORT BIO
+
+Siwei Cheng studies inequality, mobility, labor markets, and quantitative methods. Her work examines how social and economic structures shape opportunities.
+
+
+ORIGINAL ABSTRACT  /  EVENTS MASTER
+
+Informal workplace networks serve as the fundamental mechanisms through which social closure operates and group-based socioeconomic inequalities are reproduced. Yet real-time, large-sample data of such interactions are notoriously scarce, largely because private workspaces are, well, private. Yet occasionally, informal interpersonal connections in the workplace may become visible in public settings---at least among one group of professionals: academics! Academic conferences are key sites for building the kinds of professional networks that shape scholarly careers. Yet, it is hardly surprising that these informal interactions are often deeply segregated by subgroups such as race, gender, and seniority. In this study, we introduce image data and computer vision models as a novel approach to understanding these interactions. First, we collect thousands of photographs of informal interaction groups at sixteen academic conferences organized by major professional associations in the United States. In the second step, using both human coders and a locally fine-tuned open-source vision–language model, we identify interaction groups and code individual-level characteristics---gender, race, and age---in the images. Third, we analyze the data to quantify group segregation and network hierarchy both within and across different conferences. Our findings challenge the notion that conferences are spaces where scholars randomly mingle. Across conferences, informal interactions are strongly segregated along racial, gender, and age lines. The level of racial segregation in these face-to-face encounters is substantially higher than that observed in more stable and structured settings such as coauthorship. Informal interactions also function as a mechanism that sustains inequality in network positions across groups: Mid-career white scholars tend to occupy the most central positions in interaction networks, conferring a status advantage relative to minority groups.
